@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI First: AI-foredrag, workshops og assistenter til salg og marketing</title>
+<meta name="description" content="Kom i gang med AI uden teknisk snak. Jan Olsen holder foredrag og workshops for folk i salg og marketing og bygger AI-assistenter til jeres opgaver.">
+<link rel="icon" href="images/aifirst-robot-navy.svg">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/poppins-500-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/poppins-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/poppins-600-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/poppins-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/poppins-700-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Poppins"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/poppins-700-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/inter-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/inter-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/inter-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root{--navy:#003060;--deep:#00234A;--sky:#00A8E8;--sky-l:#D6F0FB;--amber:#FFB703;--ink:#0A1722;--line:#D5E0EB;--white:#fff;
+--head:'Poppins',Verdana,sans-serif;--body:'Inter',Verdana,sans-serif;--r:20px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;font:400 18px/1.6 var(--body);color:var(--ink);background:var(--white);overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+section{padding:112px 0}
+h1,h2,h3{font-family:var(--head);color:var(--navy);margin:0;text-wrap:balance}
+h1{font-size:clamp(2.9rem,7.2vw,5.9rem);font-weight:700;line-height:1;letter-spacing:-.035em}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:700;line-height:1.08;letter-spacing:-.025em;max-width:15em}
+h3{font-size:1.4rem;font-weight:600;line-height:1.25;letter-spacing:-.01em}
+p{margin:0 0 1em}
+p,li{text-wrap:pretty}
+.lead{font-size:1.2rem;line-height:1.55;max-width:34em;margin:24px 0 0}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 3px var(--white);border-radius:8px}
+.demo :focus-visible,.care :focus-visible,footer :focus-visible,.sticky :focus-visible{outline-color:var(--amber);box-shadow:0 0 0 3px var(--navy)}
+::selection{background:var(--amber);color:var(--navy)}
+.btn{display:inline-block;font:600 1.05rem/1.3 var(--head);padding:17px 30px;border-radius:999px;text-decoration:none;transition:transform .18s}
+.btn:hover{transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-line{border:2px solid var(--navy);color:var(--navy)}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.tag{font:600 1rem/1.3 var(--head);margin:0 0 10px}
+.robot{display:block;color:var(--navy)}
+.eye{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.soft{background:#F4F7FB}
+
+/* Top og hero */
+.top{background:var(--amber);color:var(--navy);overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header.wrap{padding-top:24px;padding-bottom:24px}
+.brand{display:flex;align-items:center;gap:12px;font:700 1.35rem/1 var(--head);text-decoration:none;white-space:nowrap}
+.brand .robot{width:50px}
+.brand .eye{animation:none}
+nav{display:flex;align-items:center;gap:30px;font:500 1rem/1.2 var(--head)}
+nav a{text-decoration:none;padding:12px 0}
+nav a:hover{text-decoration:underline}
+nav .pill{background:var(--navy);color:var(--white);padding:13px 22px;border-radius:999px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:20px;align-items:end}
+.hero.wrap{padding-top:48px}
+.hero-text{padding-bottom:88px;position:relative;z-index:2}
+.hero .lead{color:var(--ink);font-size:1.28rem}
+.hero-img{position:relative;align-self:end}
+.hero-img::before{content:"";position:absolute;left:50%;bottom:0;width:112%;aspect-ratio:1;border-radius:50% 50% 0 0;transform:translateX(-50%);background:#FFCB47}
+.hero-img img{position:relative;width:118%;max-width:none;margin-left:-9%}
+.bubble{position:absolute;z-index:3;left:-70px;bottom:56px;background:var(--white);color:var(--navy);font:600 1.1rem/1.35 var(--head);padding:18px 22px;border-radius:20px 20px 4px 20px;max-width:250px;margin:0;transform:rotate(-3deg);box-shadow:0 14px 34px rgba(0,48,96,.2)}
+
+/* Demo */
+.demo{background:var(--navy);color:var(--white)}
+.demo h2{color:var(--white)}
+.demo-head{display:flex;justify-content:space-between;align-items:end;gap:40px}
+.demo-head .robot{color:var(--amber);width:150px;flex:none}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:48px 0 20px}
+.tabs button{font:600 1rem/1.3 var(--head);cursor:pointer;border-radius:999px;padding:13px 22px;border:2px solid rgba(255,255,255,.35);background:none;color:var(--white)}
+.tabs button:hover{border-color:var(--white)}
+.tabs button[aria-selected=true]{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+.panel{display:grid;grid-template-columns:1fr 1.15fr 1.25fr;gap:16px;margin-bottom:16px}
+.panel[hidden],.c-res[hidden]{display:none}
+.p-in,.p-out,.p-steps{border-radius:var(--r);padding:28px;margin:0;min-height:230px}
+.p-in{background:var(--white);color:var(--navy)}
+.say{font:500 1.25rem/1.4 var(--head);margin:0}
+.p-steps{background:var(--deep);list-style:none;display:flex;flex-direction:column;justify-content:center;gap:22px}
+.p-steps li{position:relative;padding-left:46px;font-weight:500}
+.p-steps li::before{content:"";position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;background:var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath d='M8.500 15.500l4.500 4.500 9-10' fill='none' stroke='%23003060' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.p-out{background:var(--sky);color:var(--deep);font-size:1.08rem;font-weight:500}
+.p-out p:last-child{margin:0}
+.p-you{grid-column:1/-1;margin:0;border:2px dashed rgba(255,255,255,.4);border-radius:var(--r);padding:20px 28px;font-size:1.1rem}
+.p-you strong{color:var(--amber)}
+.run .p-steps li{animation:up .45s both;animation-delay:calc(.35s + var(--i)*.75s)}
+.run .p-steps li::before{animation:pop .4s both;animation-delay:calc(.75s + var(--i)*.75s)}
+.run .p-out{animation:up .5s 2.75s both}
+.run .p-you{animation:up .5s 3.3s both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+@keyframes pop{from{transform:scale(0)}}
+.demo-note{display:inline-flex;align-items:center;gap:10px;color:#C5D6E8;font-size:1rem;margin:0 0 20px}
+.demo-note::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--amber);flex:none}
+.demo-foot{display:flex;justify-content:flex-end;margin-top:4px}
+.again{background:none;border:0;color:var(--white);font:600 1rem/1.3 var(--head);text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:10px 0}
+
+/* Hvorfor det går i stå */
+.split{display:grid;grid-template-columns:1fr 1.25fr;gap:80px;align-items:start}
+.stall{border-top:3px solid var(--navy)}
+.stall>div{padding:28px 0;border-bottom:1px solid var(--line)}
+.stall p{margin:8px 0 0}
+.stall .fix{font-weight:600;color:var(--navy);padding-left:32px;position:relative;margin-top:14px}
+.stall .fix::before{content:"";position:absolute;left:0;top:.3em;width:18px;height:18px;border-radius:50%;background:var(--amber)}
+
+/* Foredrag */
+.blocks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.block{border-radius:var(--r);padding:36px 32px 40px}
+.block h3{font-size:2rem;line-height:1.1;font-weight:700;margin-bottom:12px}
+.block ul{margin:22px 0 0;padding:0;list-style:none}
+.block li{padding:12px 0;border-top:1px solid rgba(0,48,96,.25);font-weight:500}
+.block p{margin:0}
+.b1{background:var(--amber)}
+.b2{background:var(--navy);color:var(--white)}
+.b2 h3{color:var(--white)}
+.b2 li{border-color:rgba(255,255,255,.25)}
+.b3{background:var(--sky);color:var(--deep)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 0;margin:28px 0 0;padding:0;list-style:none;color:var(--navy);font-weight:500}
+.facts li+li::before{content:"·";margin:0 14px;color:rgba(0,48,96,.45)}
+.next{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin:56px 0 0;padding-top:28px;border-top:2px solid rgba(0,48,96,.2);font:600 1.2rem/1.4 var(--head);color:var(--navy)}
+.next p{margin:0}
+.next a{text-decoration:underline;text-decoration-skip-ink:none;text-decoration-color:var(--amber);text-decoration-thickness:3px;white-space:nowrap}
+.next a:hover{text-decoration-color:var(--navy)}
+
+/* Workshops */
+.ws{background:var(--sky-l)}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:56px}
+.theme{border-top:3px solid var(--navy);padding:24px 0 36px}
+.theme p{margin:10px 0 0}
+.formats{display:grid;grid-template-columns:4fr 5fr 8fr;gap:16px;margin-top:16px}
+.formats>div{background:var(--navy);color:var(--white);border-radius:var(--r);padding:28px}
+.formats h3{color:var(--white)}
+.formats .big{font:700 2.1rem/1.1 var(--head);color:var(--amber);margin:0 0 8px}
+.formats p:last-child{margin:10px 0 0}
+.after{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;margin-top:72px}
+.after ul{margin:0;padding:0;list-style:none}
+.after li{font:500 1.2rem/1.4 var(--head);color:var(--navy);padding:16px 0;border-top:2px solid rgba(0,48,96,.2)}
+
+/* Assistenter */
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:end;margin-top:56px}
+.levels>div{border-radius:var(--r);padding:30px;display:flex;flex-direction:column;justify-content:flex-end}
+.levels p{margin:10px 0 0}
+.l1{background:var(--sky-l);min-height:220px}
+.l2{background:#8FD9F7;min-height:290px}
+.l3{background:var(--sky);min-height:360px}
+.seen{font:500 1.2rem/1.5 var(--head);color:var(--navy);max-width:40em;margin:40px 0 0}
+.seen a{text-decoration-color:var(--sky)}
+.build{font-size:2rem;margin-top:80px}
+ol.steps{list-style:none;counter-reset:s;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--amber);font:700 1.8rem/1 var(--head);color:var(--navy);margin-bottom:18px}
+.steps h4{font:600 1.4rem/1.25 var(--head);color:var(--navy);margin:0;letter-spacing:-.01em}
+.steps p{margin:8px 0 0}
+
+/* Vælger */
+.choose{background:var(--sky)}
+.choose .lead{color:var(--deep)}
+.c-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;margin-top:48px;align-items:stretch}
+.c-opts{display:flex;flex-direction:column;gap:12px}
+.c-opts button{font:600 1.12rem/1.3 var(--head);cursor:pointer;text-align:left;background:none;border:2px solid var(--navy);color:var(--navy);border-radius:16px;padding:20px 24px}
+.c-opts button:hover{background:rgba(255,255,255,.3)}
+.c-opts button[aria-checked=true]{background:var(--navy);color:var(--white)}
+.c-res{background:var(--white);border-radius:var(--r);padding:40px;height:100%;display:flex;flex-direction:column;align-items:flex-start}
+.c-res h3{font-size:2.1rem;line-height:1.12;font-weight:700;margin-bottom:14px}
+.c-res p:not(.tag){font-size:1.15rem}
+.c-act{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.c-act .more{font:600 1rem/1.3 var(--head);color:var(--navy);padding:10px 0}
+.c-empty h3{color:rgba(0,48,96,.7)}
+
+/* Egne eksempler */
+.own{margin-top:96px}
+.own>h3{font-size:2rem;line-height:1.15;font-weight:700}
+.own>.lead{margin-top:14px}
+.case{display:grid;grid-template-columns:1fr 1.25fr 1.45fr;gap:16px;margin-top:40px;align-items:stretch}
+.case+.case{margin-top:16px}
+.case-name{border-top:3px solid var(--navy);padding-top:20px}
+.case-name h4{font:700 1.45rem/1.2 var(--head);color:var(--navy);margin:0;letter-spacing:-.01em}
+.case-name p{margin:8px 0 0;color:var(--navy);font-weight:500}
+.was,.now{border-radius:var(--r);padding:26px 28px}
+.was{background:#F4F7FB}
+.now{background:var(--sky-l)}
+.was p,.now p{margin:0}
+.now .mine{margin-top:16px;padding-left:30px;position:relative;font-weight:600;color:var(--navy)}
+.now .mine::before{content:"";position:absolute;left:0;top:.3em;width:18px;height:18px;border-radius:50%;background:var(--amber)}
+.own .seen{margin-top:32px}
+
+/* Om, omtanke, spørgsmål */
+.about{display:grid;grid-template-columns:360px 1fr;gap:80px;align-items:center}
+.about .first{font:500 1.35rem/1.5 var(--head);color:var(--navy);margin-top:28px}
+.care{background:var(--navy);color:var(--white)}
+.care h2,.care h3{color:var(--white)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:56px}
+.three>div{border-top:3px solid var(--amber);padding-top:22px}
+.three p{margin:10px 0 0}
+.faq{border-top:3px solid var(--navy)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 1.15rem/1.4 var(--head);color:var(--navy);padding:22px 48px 22px 0;position:relative;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:1.9rem;line-height:1.3}
+details[open] summary::after{content:"\2013"}
+details p{max-width:42em;padding-bottom:10px}
+
+/* Kontakt */
+.cta{background:var(--amber)}
+.cta .wrap{display:grid;grid-template-columns:1.7fr 1fr;gap:60px;align-items:center}
+.cta h2{font-size:clamp(2.4rem,5.6vw,4.6rem)}
+.cta-jan{width:100%;max-width:320px;aspect-ratio:1;border-radius:50%;background:#FFCB47;overflow:hidden;justify-self:end;display:flex;align-items:flex-end;justify-content:center}
+.cta-jan img{width:88%;margin-bottom:-4%}
+.flow{list-style:none;counter-reset:f;margin:32px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px;color:var(--navy);font-weight:500}
+.flow li{display:flex;align-items:center;gap:10px;counter-increment:f}
+.flow li::before{content:counter(f);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--navy);color:var(--amber);font:700 .9rem/1 var(--head);flex:none}
+.direct{margin:22px 0 0;font-size:1.05rem}
+.direct a{font-weight:600}
+.sticky{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+footer{background:var(--navy);color:#C9D8E8;font-size:1rem;padding:32px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+footer a{color:var(--white)}
+
+@media(max-width:980px){
+ section{padding:76px 0}
+ header{flex-wrap:wrap;row-gap:6px}
+ header.wrap{padding-bottom:8px}
+ nav{width:100%;gap:24px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+ nav .pill{display:none}
+ .hero{grid-template-columns:1fr}
+ .hero.wrap{padding-top:28px}
+ .hero-text{padding-bottom:36px}
+ .hero-img{width:min(340px,78vw);margin:0 auto}
+ .bubble{left:-24px;bottom:28px;font-size:1rem;max-width:200px;padding:14px 18px}
+ .demo-head .robot{width:88px}
+ .case{grid-template-columns:1fr}
+ .own{margin-top:64px}
+ .panel,.split,.blocks,.themes,.formats,.after,.levels,.c-grid,.three,.about,.cta .wrap{grid-template-columns:1fr}
+ .split,.about,.after,.three{gap:36px}
+ .p-in,.p-out,.p-steps{min-height:0;padding:24px}
+ .l1,.l2,.l3{min-height:0}
+ ol.steps{grid-template-columns:1fr 1fr}
+ .about img{max-width:260px}
+ .c-res{padding:30px;min-height:290px}
+ .cta-jan{max-width:180px;justify-self:start;order:-1}
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--navy);box-shadow:0 -8px 24px rgba(0,35,74,.25);transform:translateY(110%);transition:transform .3s cubic-bezier(.16,1,.3,1)}
+ .sticky{visibility:hidden}
+ .sticky.on{transform:none;visibility:visible}
+ .sticky a{flex:1;text-align:center;padding:14px 10px;font-size:1rem}
+ .sticky .btn-amber{background:var(--amber);color:var(--navy)}
+ .sticky .btn-ghost{border:2px solid rgba(255,255,255,.6);color:var(--white)}
+ footer{padding-bottom:96px}
+}
+@media(max-width:560px){
+ .wrap{padding:0 20px}
+ .cta .btn{flex:1 1 100%;text-align:center}
+ .flow{flex-direction:column;align-items:flex-start}
+ ol.steps{grid-template-columns:1fr}
+ .demo-head{align-items:flex-start;gap:16px}
+ .tabs button{padding:11px 16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important;transition:none!important}}
+.btn:active{transform:translateY(0) scale(.98)}
+</style>
+</head>
+<body>
+<div class="top" id="top">
+ <header class="wrap">
+  <a class="brand" href="#top" aria-label="AI First, til toppen"><svg aria-hidden="true" class="robot" xmlns="http://www.w3.org/2000/svg" viewBox="485 234 530 487"><g fill="currentColor"><path d="M 883.21875 532.921875 C 883.027344 539.804688 880.332031 544.042969 874.714844 546.554688 C 868.9375 549.132812 864.488281 546.867188 860.832031 542.734375 C 858.75 540.382812 857.4375 537.328125 855.855469 534.546875 C 851.921875 527.617188 846.207031 522.765625 838.128906 522.820312 C 830.285156 522.875 823.824219 526.558594 819.945312 533.859375 C 818.785156 536.046875 817.628906 538.257812 816.238281 540.300781 C 811.785156 546.828125 805.636719 549.027344 799.777344 546.339844 C 793.324219 543.378906 790.542969 537.214844 792.714844 529.527344 C 797.359375 513.121094 808.4375 502.855469 824.472656 498.066406 C 848.089844 491.007812 874.796875 505.085938 881.894531 527.976562 C 882.476562 529.855469 882.917969 531.777344 883.21875 532.921875 Z"/><path d="M 1014.757812 512.324219 C 1014.578125 490.175781 1002.113281 474.597656 980.382812 469.964844 C 975.652344 468.957031 973.863281 466.902344 972.789062 462.695312 C 957.6875 403.507812 897.652344 364.472656 846.039062 365.738281 C 818.960938 366.398438 791.855469 365.855469 763.644531 365.855469 C 763.644531 348.949219 763.515625 333.050781 763.828125 317.164062 C 763.863281 315.433594 766.113281 313.140625 767.90625 312.15625 C 782.289062 304.261719 791.972656 288.128906 790.09375 273.675781 C 787.710938 255.347656 778.160156 242.179688 760.304688 236.328125 C 756.875 235.203125 753.417969 234.609375 750 234.480469 C 746.582031 234.609375 743.125 235.203125 739.691406 236.328125 C 721.839844 242.179688 712.289062 255.347656 709.90625 273.675781 C 708.027344 288.128906 717.710938 304.261719 732.09375 312.15625 C 733.886719 313.140625 736.136719 315.433594 736.167969 317.164062 C 736.484375 333.050781 736.355469 348.949219 736.355469 365.855469 C 708.144531 365.855469 681.039062 366.398438 653.960938 365.738281 C 602.347656 364.472656 542.3125 403.507812 527.207031 462.695312 C 526.132812 466.902344 524.347656 468.957031 519.617188 469.964844 C 497.886719 474.597656 485.417969 490.175781 485.242188 512.324219 C 485.097656 530.496094 485.160156 548.667969 485.390625 566.839844 C 485.640625 586.753906 498.546875 603.210938 517.984375 607.976562 C 522.84375 609.167969 524.761719 611.28125 525.863281 616.050781 C 539.679688 676.078125 595.1875 720.183594 656.675781 720.207031 C 687.78125 720.21875 718.890625 720.261719 750 720.265625 C 781.109375 720.261719 812.214844 720.21875 843.324219 720.207031 C 904.8125 720.183594 960.316406 676.078125 974.136719 616.050781 C 975.238281 611.28125 977.15625 609.167969 982.015625 607.976562 C 1001.453125 603.210938 1014.359375 586.753906 1014.609375 566.839844 C 1014.839844 548.667969 1014.902344 530.496094 1014.757812 512.324219 Z M 950.136719 577.746094 C 949.859375 588.578125 948.488281 599.632812 945.757812 610.101562 C 933.84375 655.816406 895.9375 687.9375 848.835938 690.300781 C 815.96875 691.949219 782.953125 690.632812 750 690.621094 C 717.046875 690.632812 684.03125 691.949219 651.164062 690.300781 C 604.058594 687.9375 566.15625 655.816406 554.242188 610.101562 C 551.511719 599.632812 550.140625 588.578125 549.863281 577.746094 C 549.230469 553.113281 549.511719 528.453125 549.703125 503.808594 C 550.1875 441.808594 597.695312 394.636719 659.710938 394.558594 C 689.808594 394.523438 719.902344 394.503906 750 394.503906 C 780.097656 394.503906 810.191406 394.523438 840.289062 394.558594 C 902.304688 394.636719 949.8125 441.808594 950.296875 503.808594 C 950.488281 528.453125 950.765625 553.113281 950.136719 577.746094 Z"/><path d="M 813.050781 595.304688 C 807.144531 592.734375 800.488281 594.730469 795.859375 600.460938 C 795.546875 600.84375 795.21875 601.222656 794.964844 601.644531 C 785.917969 616.730469 768.328125 625.527344 750 625.976562 C 731.671875 625.527344 714.082031 616.730469 705.035156 601.644531 C 704.78125 601.222656 704.453125 600.84375 704.140625 600.460938 C 699.511719 594.730469 692.855469 592.734375 686.949219 595.304688 C 680.863281 597.953125 677.332031 604.800781 679.726562 612.15625 C 681.355469 617.164062 684.332031 622.09375 687.828125 626.074219 C 704.328125 644.882812 725.6875 652.933594 750 653.753906 C 774.3125 652.933594 795.671875 644.882812 812.171875 626.074219 C 815.667969 622.09375 818.644531 617.164062 820.273438 612.15625 C 822.667969 604.800781 819.136719 597.953125 813.050781 595.304688 Z"/><path class="eye" d="M 700.519531 522.515625 C 700.71875 500.652344 683.875 483.410156 662.21875 483.3125 C 641.675781 483.21875 624.410156 500.53125 624.269531 521.359375 C 624.121094 543.84375 640.15625 560.472656 662.082031 560.574219 C 683.625 560.671875 700.324219 544.136719 700.519531 522.515625 Z"/></g></svg><span>AI FIRST</span></a>
+  <nav aria-label="Menu"><a href="#foredrag">Foredrag</a><a href="#workshops">Workshops</a><a href="#assistenter">AI-assistenter</a><a href="#om">Om Jan</a><a class="pill" href="https://calendly.com/janolsen/30-min-ai-session" target="_blank" rel="noopener">Book en gratis snak<span class="sr"> (åbner Calendly i en ny fane)</span></a></nav>
+ </header>
+ <div class="wrap hero">
+  <div class="hero-text">
+   <h1>AI, du kan bruge på mandag</h1>
+   <p class="lead">Jeg hedder Jan. Jeg holder foredrag, træner teams og bygger AI-assistenter til folk i salg og marketing. I klart sprog og med opgaver fra din egen hverdag.</p>
+   <div class="btns"><a class="btn btn-navy" href="https://calendly.com/janolsen/30-min-ai-session" target="_blank" rel="noopener">Book en gratis snak<span class="sr"> (åbner Calendly i en ny fane)</span></a><a class="btn btn-line" href="#demo">Se AI løse en opgave</a></div>
+  </div>
+  <div class="hero-img"><img src="images/jan-portraet.png" width="480" height="600" alt="Jan Olsen, der står bag AI First"><p class="bubble">Nej, du behøver ikke kunne kode.</p></div>
+ </div>
+</div>
+
+<main>
+<section class="demo" id="demo"><div class="wrap">
+ <div class="demo-head"><div><h2>Vælg en opgave, og se AI gå i gang</h2><p class="lead">AI laver forarbejdet. Du træffer beslutningen.</p></div><svg aria-hidden="true" class="robot" xmlns="http://www.w3.org/2000/svg" viewBox="485 234 530 487"><g fill="currentColor"><path d="M 883.21875 532.921875 C 883.027344 539.804688 880.332031 544.042969 874.714844 546.554688 C 868.9375 549.132812 864.488281 546.867188 860.832031 542.734375 C 858.75 540.382812 857.4375 537.328125 855.855469 534.546875 C 851.921875 527.617188 846.207031 522.765625 838.128906 522.820312 C 830.285156 522.875 823.824219 526.558594 819.945312 533.859375 C 818.785156 536.046875 817.628906 538.257812 816.238281 540.300781 C 811.785156 546.828125 805.636719 549.027344 799.777344 546.339844 C 793.324219 543.378906 790.542969 537.214844 792.714844 529.527344 C 797.359375 513.121094 808.4375 502.855469 824.472656 498.066406 C 848.089844 491.007812 874.796875 505.085938 881.894531 527.976562 C 882.476562 529.855469 882.917969 531.777344 883.21875 532.921875 Z"/><path d="M 1014.757812 512.324219 C 1014.578125 490.175781 1002.113281 474.597656 980.382812 469.964844 C 975.652344 468.957031 973.863281 466.902344 972.789062 462.695312 C 957.6875 403.507812 897.652344 364.472656 846.039062 365.738281 C 818.960938 366.398438 791.855469 365.855469 763.644531 365.855469 C 763.644531 348.949219 763.515625 333.050781 763.828125 317.164062 C 763.863281 315.433594 766.113281 313.140625 767.90625 312.15625 C 782.289062 304.261719 791.972656 288.128906 790.09375 273.675781 C 787.710938 255.347656 778.160156 242.179688 760.304688 236.328125 C 756.875 235.203125 753.417969 234.609375 750 234.480469 C 746.582031 234.609375 743.125 235.203125 739.691406 236.328125 C 721.839844 242.179688 712.289062 255.347656 709.90625 273.675781 C 708.027344 288.128906 717.710938 304.261719 732.09375 312.15625 C 733.886719 313.140625 736.136719 315.433594 736.167969 317.164062 C 736.484375 333.050781 736.355469 348.949219 736.355469 365.855469 C 708.144531 365.855469 681.039062 366.398438 653.960938 365.738281 C 602.347656 364.472656 542.3125 403.507812 527.207031 462.695312 C 526.132812 466.902344 524.347656 468.957031 519.617188 469.964844 C 497.886719 474.597656 485.417969 490.175781 485.242188 512.324219 C 485.097656 530.496094 485.160156 548.667969 485.390625 566.839844 C 485.640625 586.753906 498.546875 603.210938 517.984375 607.976562 C 522.84375 609.167969 524.761719 611.28125 525.863281 616.050781 C 539.679688 676.078125 595.1875 720.183594 656.675781 720.207031 C 687.78125 720.21875 718.890625 720.261719 750 720.265625 C 781.109375 720.261719 812.214844 720.21875 843.324219 720.207031 C 904.8125 720.183594 960.316406 676.078125 974.136719 616.050781 C 975.238281 611.28125 977.15625 609.167969 982.015625 607.976562 C 1001.453125 603.210938 1014.359375 586.753906 1014.609375 566.839844 C 1014.839844 548.667969 1014.902344 530.496094 1014.757812 512.324219 Z M 950.136719 577.746094 C 949.859375 588.578125 948.488281 599.632812 945.757812 610.101562 C 933.84375 655.816406 895.9375 687.9375 848.835938 690.300781 C 815.96875 691.949219 782.953125 690.632812 750 690.621094 C 717.046875 690.632812 684.03125 691.949219 651.164062 690.300781 C 604.058594 687.9375 566.15625 655.816406 554.242188 610.101562 C 551.511719 599.632812 550.140625 588.578125 549.863281 577.746094 C 549.230469 553.113281 549.511719 528.453125 549.703125 503.808594 C 550.1875 441.808594 597.695312 394.636719 659.710938 394.558594 C 689.808594 394.523438 719.902344 394.503906 750 394.503906 C 780.097656 394.503906 810.191406 394.523438 840.289062 394.558594 C 902.304688 394.636719 949.8125 441.808594 950.296875 503.808594 C 950.488281 528.453125 950.765625 553.113281 950.136719 577.746094 Z"/><path d="M 813.050781 595.304688 C 807.144531 592.734375 800.488281 594.730469 795.859375 600.460938 C 795.546875 600.84375 795.21875 601.222656 794.964844 601.644531 C 785.917969 616.730469 768.328125 625.527344 750 625.976562 C 731.671875 625.527344 714.082031 616.730469 705.035156 601.644531 C 704.78125 601.222656 704.453125 600.84375 704.140625 600.460938 C 699.511719 594.730469 692.855469 592.734375 686.949219 595.304688 C 680.863281 597.953125 677.332031 604.800781 679.726562 612.15625 C 681.355469 617.164062 684.332031 622.09375 687.828125 626.074219 C 704.328125 644.882812 725.6875 652.933594 750 653.753906 C 774.3125 652.933594 795.671875 644.882812 812.171875 626.074219 C 815.667969 622.09375 818.644531 617.164062 820.273438 612.15625 C 822.667969 604.800781 819.136719 597.953125 813.050781 595.304688 Z"/><path class="eye" d="M 700.519531 522.515625 C 700.71875 500.652344 683.875 483.410156 662.21875 483.3125 C 641.675781 483.21875 624.410156 500.53125 624.269531 521.359375 C 624.121094 543.84375 640.15625 560.472656 662.082031 560.574219 C 683.625 560.671875 700.324219 544.136719 700.519531 522.515625 Z"/></g></svg></div>
+ <div class="tabs" role="tablist" aria-label="Eksempler på opgaver"><button type="button" role="tab" id="t0" aria-controls="p0" aria-selected="true">Kundemødet</button><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="false">Tilbuddet</button><button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false">Nyhedsbrevet</button><button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false">Månedsrapporten</button><button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false">Kundesvarene</button><button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false">Den nye kollega</button></div>
+ <p class="demo-note">Opdigtede eksempler. Jeres egne bygger på jeres opgaver og materiale.</p>
+ <div id="demo-box">
+  <div class="panel" role="tabpanel" id="p0" aria-labelledby="t0" tabindex="0">
+   <div class="p-in"><p class="tag">Dig, kl. 16.42</p><p class="say">Jeg har møde med Nordhavn Byg i morgen kl. 10. Gør mig klar.</p></div>
+   <ol class="p-steps"><li style="--i:0">Læser kundens hjemmeside og nyheder</li><li style="--i:1">Gennemgår jeres seneste mails</li><li style="--i:2">Finder det, I ikke fik afsluttet sidst</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Nordhavn Byg åbner en afdeling i Aarhus til marts. Sidst spurgte de til leveringstid og fik ikke svar. Tag tidsplanen med, og spørg, hvem der skal bemande Aarhus.</p></div>
+   <p class="p-you"><strong>Din del:</strong> Du vælger vinklen og holder mødet.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0" hidden>
+   <div class="p-in"><p class="tag">Dine mødenoter</p><p class="say">40 medarb., vil i gang før påske, bekymret for oplæring, budget ikke nævnt.</p></div>
+   <ol class="p-steps"><li style="--i:0">Finder jeres tre mest lignende tilbud</li><li style="--i:1">Skriver løsning og tidsplan ud fra noterne</li><li style="--i:2">Markerer det, der mangler svar på</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Et udkast på to sider i jeres egen skabelon. Oplæring har fået sit eget afsnit. To punkter er markeret: budget og kontaktperson.</p></div>
+   <p class="p-you"><strong>Din del:</strong> Du sætter prisen, retter forbehold og sender.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0" hidden>
+   <div class="p-in"><p class="tag">En løs idé</p><p class="say">Noget om, at vi er begyndt at tilbyde service om lørdagen.</p></div>
+   <ol class="p-steps"><li style="--i:0">Henter jeres stilguide og de seneste nyhedsbreve</li><li style="--i:1">Skriver tre vinkler og fem emnelinjer</li><li style="--i:2">Tjekker, at tone og fakta passer</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Emnelinje: "Printeren går i stykker lørdag kl. 9. Hvad så?" Derefter 120 ord og ét link. Åbningstiderne er markeret til kontrol.</p></div>
+   <p class="p-you"><strong>Din del:</strong> Du vælger vinklen, tjekker fakta og godkender.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0" hidden>
+   <div class="p-in"><p class="tag">Den 1. i måneden</p><p class="say">Lav rapporten for november.</p></div>
+   <ol class="p-steps"><li style="--i:0">Henter tal fra Analytics, Search Console og Google Ads</li><li style="--i:1">Sammenligner med oktober og sidste år</li><li style="--i:2">Skriver de vigtigste udsving ud i klart sprog</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Henvendelser steg fra 38 til 47. Det meste kom fra én side, som fik ny tekst i oktober. Annoncerne blev dyrere pr. klik, særligt på mobil.</p></div>
+   <p class="p-you"><strong>Din del:</strong> Du vurderer årsagen og beslutter næste skridt.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0" hidden>
+   <div class="p-in"><p class="tag">Et regneark</p><p class="say">412 svar fra kundeundersøgelsen. Hvad siger de egentlig?</p></div>
+   <ol class="p-steps"><li style="--i:0">Læser alle svar</li><li style="--i:1">Grupperer dem efter emne og stemning</li><li style="--i:2">Finder citater, der viser mønstret</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Tre emner går igen: ventetid på telefonen, uklare priser og ros til montørerne. Ventetid nævnes oftest af kunder, der har været hos jer under et år.</p></div>
+   <p class="p-you"><strong>Din del:</strong> Du kontrollerer mønstret og vælger, hvad I gør ved det.</p>
+  </div>
+  <div class="panel" role="tabpanel" id="p5" aria-labelledby="t5" tabindex="0" hidden>
+   <div class="p-in"><p class="tag">Sofie, anden arbejdsdag</p><p class="say">Hvordan opretter jeg en returordre, når kunden ikke har en faktura?</p></div>
+   <ol class="p-steps"><li style="--i:0">Søger i jeres egne vejledninger</li><li style="--i:1">Finder den gældende procedure</li><li style="--i:2">Svarer med henvisning til dokumentet</li></ol>
+   <div class="p-out"><p class="tag">AI's udkast</p><p>Find ordren med kundens telefonnummer, og vælg "Retur uden bilag". Se side 4 i vejledningen Returvarer. Er beløbet over 5.000 kr., skal lederen godkende.</p></div>
+   <p class="p-you"><strong>Din del:</strong> I holder vejledningerne opdateret og tager de svære spørgsmål.</p>
+  </div>
+ </div>
+ <div class="demo-foot"><button class="again" id="again" type="button">Afspil igen</button></div>
+</div></section>
+
+<section><div class="wrap split">
+ <div><h2>Værktøjerne er købt. Hvorfor bliver de så ikke brugt?</h2><p class="lead">At få adgang til ChatGPT, Claude eller Copilot tager fem minutter. At få et helt team til at bruge dem fornuftigt er en anden opgave. Her går det ofte i stå.</p></div>
+ <div class="stall">
+  <div><h3>Svarene lyder som alle andres</h3><p>AI kender hverken jeres kunder, jeres produkter eller jeres tone.</p><p class="fix">Vi giver den jeres viden, eksempler og stil.</p></div>
+  <div><h3>Alle gør det på hver sin måde</h3><p>Én kollega har fundet en god metode. Den ligger gemt i en chat, ingen andre kan se.</p><p class="fix">Vi samler det, der virker, i fælles skabeloner og assistenter.</p></div>
+  <div><h3>Ingen har valgt opgaverne</h3><p>"Brug noget mere AI" er svært at gå i gang med. "Brug AI til mødeforberedelsen" kan man begynde på i dag.</p><p class="fix">Vi udpeger de opgaver, hvor det bedst kan betale sig.</p></div>
+  <div><h3>Reglerne er uklare</h3><p>Må man lægge en kundeliste ind? De forsigtige holder sig væk, og de modige gætter.</p><p class="fix">Vi aftaler enkle regler for data og godkendelse.</p></div>
+ </div>
+</div></section>
+
+<section class="choose" id="vaelg"><div class="wrap">
+ <h2>Hvad lyder mest som jer?</h2>
+ <p class="lead">Vælg det, der passer bedst, så får du mit bud på, hvor I skal starte.</p>
+ <div class="c-grid"><div class="c-opts" role="radiogroup" aria-label="Vælg jeres situation"><button type="button" role="radio" aria-checked="false" tabindex="0" data-c="0">Alle skal have samme udgangspunkt</button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="1">Vi har prøvet lidt, men det er tilfældigt</button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="2">Vi vil ændre måden, vi arbejder på</button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="3">Én bestemt opgave æder vores tid</button><button type="button" role="radio" aria-checked="false" tabindex="-1" data-c="4">Jeg skal træffe beslutninger om AI</button></div><div aria-live="polite"><div class="c-res c-empty" id="c-none"><p class="tag">Mit bud</p><h3>Vælg det, der passer bedst</h3><p>Så får du mit bud på, hvor I kan starte, og hvor du kan læse mere.</p></div><div class="c-res" id="c0" hidden><p class="tag">Mit bud</p><h3>Et foredrag</h3><p>45-90 minutter for hele huset. Følg op med en workshop for dem, der skal videre først.</p><div class="c-act"><a class="btn btn-navy" href="#kontakt">Tag en snak om et foredrag</a><a class="more" href="#foredrag">Læs om foredrag</a></div></div><div class="c-res" id="c1" hidden><p class="tag">Mit bud</p><h3>En workshop på en halv eller hel dag</h3><p>I bliver enige om opgaver og metode og går hjem med arbejdsgange, der er prøvet af.</p><div class="c-act"><a class="btn btn-navy" href="#kontakt">Tag en snak om en workshop</a><a class="more" href="#workshops">Læs om workshops</a></div></div><div class="c-res" id="c2" hidden><p class="tag">Mit bud</p><h3>Et forløb over fire uger</h3><p>Tre halve dage med tid til at øve sig imellem, så de nye vaner når at sætte sig.</p><div class="c-act"><a class="btn btn-navy" href="#kontakt">Tag en snak om et forløb</a><a class="more" href="#workshops">Læs om forløbet</a></div></div><div class="c-res" id="c3" hidden><p class="tag">Mit bud</p><h3>En AI-assistent</h3><p>Bygget til netop den opgave, med jeres viden, skabeloner og regler.</p><div class="c-act"><a class="btn btn-navy" href="#kontakt">Tag en snak om en assistent</a><a class="more" href="#assistenter">Læs om assistenter</a></div></div><div class="c-res" id="c4" hidden><p class="tag">Mit bud</p><h3>Strategisk sparring</h3><p>På timebasis: valg af værktøjer, prioritering af opgaver og regler for brugen.</p><div class="c-act"><a class="btn btn-navy" href="#kontakt">Tag en gratis snak</a></div></div></div></div>
+</div></section>
+
+<section id="foredrag" class="soft"><div class="wrap">
+ <h2>Foredrag, der ender med: "Det prøver jeg"</h2>
+ <p class="lead">Til medarbejderdagen, kundearrangementet, netværksmødet eller konferencen. Jeg viser to-tre værktøjer live, bruger eksempler fra jeres branche og sætter god tid af til spørgsmål.</p>
+ <div class="blocks">
+  <article class="block b1"><h3>AI i praksis</h3><p>For jer, der vil have grundforståelsen på plads.</p><ul><li>Hvad en sprogmodel er, uden formler</li><li>Hvad den er god til, og hvor den fejler</li><li>Sådan stiller du en opgave, så svaret kan bruges</li><li>Fem opgaver, I kan begynde med</li></ul></article>
+  <article class="block b2"><h3>AI og salg</h3><p>For sælgere, salgsledere og kundeansvarlige.</p><ul><li>Research og mødeforberedelse</li><li>Mails, der stadig lyder som dig</li><li>Fra mødenoter til udkast til tilbud</li><li>AI sammen med jeres CRM-system</li></ul></article>
+  <article class="block b3"><h3>AI og marketing</h3><p>For marketingteams, bureauer og kommunikationsfolk.</p><ul><li>Indhold i jeres egen tone</li><li>Kampagner, annoncer og test af budskaber</li><li>SEO, når kunderne også spørger AI</li><li>Kundeindsigt fra data, I allerede har</li></ul></article>
+ </div>
+ <ul class="facts"><li>45-90 minutter</li><li>Op til 150 deltagere</li><li>Hos jer eller online</li></ul>
+ <div class="next"><p>Skal jeg holde et foredrag hos jer?</p><a href="#kontakt">Tag en gratis snak →</a></div>
+</div></section>
+
+<section id="workshops" class="ws"><div class="wrap">
+ <h2>Workshops, hvor I får noget fra hånden</h2>
+ <p class="lead">I arbejder med jeres egne opgaver fra start til slut. Vi finder dem sammen inden dagen, og hver deltager går hjem med mindst én arbejdsgang, der er prøvet af.</p>
+ <div class="themes">
+  <div class="theme"><h3>Skriv bedre med AI</h3><p>Lær at give AI rolle, baggrund, eksempler og krav. I laver en fælles stilguide og en samling prompts (instruktioner til AI) til de tekster, I skriver oftest.</p></div>
+  <div class="theme"><h3>AI i salgsarbejdet</h3><p>Vi følger én kunde hele vejen: research, første mail, møde, referat og tilbud. Hvert trin ender med en skabelon, sælgerne kan bruge igen.</p></div>
+  <div class="theme"><h3>En måneds indhold på en eftermiddag</h3><p>Fra temaer og målgrupper til en plan med udkast til artikler, nyhedsbreve og opslag. Undervejs lærer I at skille de gode udkast fra de kedelige.</p></div>
+  <div class="theme"><h3>AI i bureauets arbejde</h3><p>Vi gennemgår en opgave fra brief til levering, finder de trin, hvor AI hjælper, og aftaler, hvordan I kvalitetssikrer og taler med kunderne om det.</p></div>
+ </div>
+ <div class="formats">
+  <div><p class="big">4 timer</p><h3>Halv dag</h3><p>To opgaver og øvelser med sparring.</p></div>
+  <div><p class="big">7 timer</p><h3>Hel dag</h3><p>Mere i dybden og en plan for, hvem der gør hvad bagefter.</p></div>
+  <div><p class="big">3 halve dage på 4 uger</p><h3>Forløb</h3><p>I prøver metoderne af mellem gangene, og vi retter det, der drillede. Det bedste valg, når vanerne skal ændres.</p></div>
+ </div>
+ <div class="after"><div><h3>Det har I, når vi er færdige</h3><p style="margin-top:12px">Op til 20 deltagere, så alle når at øve sig. Det foregår hos jer, og hver deltager skal have en bærbar med.</p></div>
+ <ul><li>Afprøvede arbejdsgange til jeres egne opgaver</li><li>Prompts og skabeloner, alle kan finde</li><li>Enkle regler for data, kvalitet og godkendelse</li><li>En prioriteret liste over de næste opgaver</li></ul></div>
+ <div class="next"><p>Vil I have en workshop med jeres egne opgaver?</p><a href="#kontakt">Tag en gratis snak →</a></div>
+</div></section>
+
+<section id="assistenter"><div class="wrap">
+ <h2>AI-assistenter, der kender jeres forretning</h2>
+ <p class="lead">En almindelig chat ved ikke, hvordan I plejer at gøre. En specialbygget assistent har jeres viden, skabeloner og regler med fra start. Jeg bygger dem som Claude Skills: faste opskrifter, som AI-værktøjet Claude følger, hver gang opgaven dukker op.</p>
+ <div class="levels">
+  <div class="l1"><h3>En god prompt</h3><p>Du skriver en grundig instruktion og får et godt svar. Næste gang skal du finde den frem igen.</p></div>
+  <div class="l2"><h3>En assistent</h3><p>Metode, tone, eksempler og krav er bygget ind. Alle i teamet løser opgaven på samme måde.</p></div>
+  <div class="l3"><h3>En assistent med adgang</h3><p>Den kobles til udvalgte systemer, henter selv data og lægger et færdigt udkast klar til godkendelse.</p></div>
+ </div>
+ <p class="seen">Du har allerede set, hvad de kan: <a href="#demo">demoen øverst</a> viser en assistent, der forbereder et kundemøde, skriver et tilbud, laver månedsrapporten og svarer en ny kollega.</p>
+ <h3 class="build">Sådan bygger vi den</h3>
+ <ol class="steps">
+  <li><h4>Kortlægning</h4><p>Vi vælger én opgave, der fylder meget, og beskriver et godt resultat.</p></li>
+  <li><h4>Opbygning</h4><p>Jeg samler jeres eksempler, regler og viden og bygger den første udgave.</p></li>
+  <li><h4>Test</h4><p>I prøver den på rigtige opgaver. Vi retter, til kvaliteten er i orden.</p></li>
+  <li><h4>Overdragelse</h4><p>Teamet lærer at bruge den, og opsætningen er jeres. Vedligehold kan aftales pr. måned.</p></li>
+ </ol>
+ <div class="next"><p>Har I en opgave, der æder jeres tid?</p><a href="#kontakt">Tag en gratis snak →</a></div>
+</div></section>
+
+
+<section id="om"><div class="wrap about">
+ <img src="images/jan-undervisning.jpg" width="400" height="600" loading="lazy" alt="Jan Olsen fortæller og gestikulerer">
+ <div>
+  <h2>Jeg underviser i det, jeg selv bruger</h2>
+  <p class="first">Jeg driver marketingbureauet JPO Marketing og bruger AI-agenter (assistenter, der selv udfører flere trin) til søgeordsanalyser, annoncekampagner, rapporter og arbejdet med hjemmesider.</p>
+  <p>Derfor kender jeg også den mindre glamourøse side: instruktionen, der skal skrives om fem gange, tallet, der skal kontrolleres, og løsningen, der var flot i en demo, men ubrugelig en travl tirsdag. Den erfaring får du med.</p>
+  <p>Jeg kommer fra marketing og taler jeres sprog. Teknikken forklarer jeg kun så langt, som du har brug for.</p>
+  <p>Skal du have nogen til at udføre SEO eller annoncering for dig, så besøg <a href="https://www.jpomarketing.dk/">JPO Marketing</a>.</p>
+ </div>
+</div>
+<div class="wrap own">
+ <h3>To opgaver fra min egen hverdag</h3>
+ <p class="lead">Fra mit arbejde i JPO Marketing. Begge dele kører i dag som Claude Skills, jeg selv har bygget.</p>
+ <div class="case">
+  <div class="case-name"><h4>Google Ads-kampagner</h4><p>Opsætning af kampagner og konti</p></div>
+  <div class="was"><p class="tag">Før</p><p>Kontoen blev bygget i hånden inde i Google Ads: kampagner, annoncegrupper, søgeord og annoncer, én ting ad gangen.</p></div>
+  <div class="now"><p class="tag">Nu</p><p>Jeg fortæller Claude, hvad kampagnen skal kunne, og mine skills sætter den op. Jeg behøver ikke engang logge ind i Google Ads.</p><p class="mine">Min del: Jeg tjekker og godkender ændringerne, før de går live.</p></div>
+ </div>
+ <div class="case">
+  <div class="case-name"><h4>Søgeordsanalyse</h4><p>Hvilke søgeord skal kunden satse på?</p></div>
+  <div class="was"><p class="tag">Før</p><p>Data blev hentet fra Google Keyword Planner, Semrush og Search Console. Derefter ventede et stort arbejde med at sortere og gruppere det hele i Excel.</p></div>
+  <div class="now"><p class="tag">Nu</p><p>Hele metoden ligger i en skill. Jeg fortæller Claude, hvad analysen skal finde frem til, og den henter, sorterer og grupperer data.</p><p class="mine">Min del: Jeg vurderer resultatet og vælger retningen sammen med kunden.</p></div>
+ </div>
+ <p class="seen">Det er den samme slags assistent, jeg bygger til jer. <a href="#assistenter">Se hvordan</a>.</p>
+</div></section>
+
+<section class="care"><div class="wrap">
+ <h2>AI tager fejl, og det gør den med stor selvtillid</h2>
+ <p class="lead">Derfor er kontrol og ansvar en del af alt, jeg underviser i og bygger.</p>
+ <div class="three">
+  <div><h3>Fakta bliver tjekket</h3><p>I lærer at spotte opdigtede tal og kilder og at stille opgaven, så AI siger til, når den mangler viden.</p></div>
+  <div><h3>Data bliver sorteret</h3><p>Vi deler jeres oplysninger op i det, der må lægges ind, det, der kræver en erhvervsaftale med leverandøren, og det, der skal holdes ude.</p></div>
+  <div><h3>Et menneske godkender</h3><p>Intet bliver sendt til en kunde eller udgivet, før en af jer har læst det. Det princip bygger jeg ind i assistenterne.</p></div>
+ </div>
+</div></section>
+
+<section class="soft"><div class="wrap split"><h2>Godt at vide, før vi snakker</h2><div class="faq">
+  <details><summary>Skal vi kunne noget på forhånd?</summary><p>Nej. Vi starter med det grundlæggende. Er nogle af jer længere fremme, får de sværere øvelser, så alle får noget ud af dagen.</p></details>
+  <details><summary>Hvad koster det?</summary><p>Prisen afhænger af format, antal deltagere og forberedelse. En AI-assistent prissættes efter, hvor kompleks opgaven er. Efter den gratis snak får du et konkret forslag med pris, før du beslutter dig.</p></details>
+  <details><summary>Hvilke AI-værktøjer arbejder vi med?</summary><p>Typisk ChatGPT, Claude og Microsoft Copilot. Har I allerede valgt et værktøj, tager foredrag og workshops udgangspunkt i det. Assistenterne bygger jeg i Claude.</p></details>
+  <details><summary>Hvad kræver det af os før en workshop?</summary><p>En kort snak om deltagerne og tre-fem opgaver, I gerne vil arbejde med. Deltagerne skal have en bærbar og adgang til det værktøj, vi vælger.</p></details>
+  <details><summary>Hvad skal du bruge for at bygge en assistent til os?</summary><p>En kollega, der kender opgaven godt, og nogle eksempler på gode resultater, fx tidligere tilbud eller tekster. Jeres team skal også have adgang til Claude.</p></details>
+  <details><summary>Må vi bruge vores egne data?</summary><p>Det afhænger af værktøjet, jeres aftale med leverandøren og typen af data. Vi gennemgår det sammen. Jeg giver ikke juridisk rådgivning, så de svære GDPR-spørgsmål skal forbi jeres egen rådgiver.</p></details>
+  <details><summary>Hvad sker der bagefter?</summary><p>Det bestemmer I. Nogle vil klare resten selv. Andre kan følge op med en workshop, en assistent eller sparring på timebasis.</p></details>
+  <details><summary>Hvad er forskellen på AI First og JPO Marketing?</summary><p>AI First hjælper dig og dine kolleger med selv at bruge AI. JPO Marketing udfører marketingopgaver som SEO og annoncering for dig. Du møder Jan begge steder.</p></details>
+ </div></div></section>
+
+<section class="cta" id="kontakt"><div class="wrap">
+ <div><h2>Hvilken opgave vil du helst slippe for?</h2>
+ <p class="lead">Fortæl mig om den på en gratis snak på 30 minutter. Du får mit bud på, om AI kan hjælpe, hvor I skal starte, og hvad det kræver. Har I ikke brug for mig, siger jeg det.</p>
+ <div class="btns"><a class="btn btn-navy" href="https://calendly.com/janolsen/30-min-ai-session" target="_blank" rel="noopener">Book en tid i min kalender<span class="sr"> (åbner Calendly i en ny fane)</span></a></div>
+ <p class="direct">Eller skriv til <a href="mailto:jo@jpomarketing.dk?subject=Gratis%20snak%20om%20AI">jo@jpomarketing.dk</a></p>
+ <ol class="flow" aria-label="Sådan foregår det"><li>Du vælger et tidspunkt</li><li>Du får en bekræftelse</li><li>30 minutter om jeres opgave, gratis</li></ol></div>
+ <div class="cta-jan"><img src="images/jan-portraet.png" width="480" height="600" alt="Jan Olsen" loading="lazy"></div>
+</div></section>
+</main>
+<div class="sticky" id="sticky" aria-label="Kontakt"><a class="btn btn-amber" href="https://calendly.com/janolsen/30-min-ai-session" target="_blank" rel="noopener">Book en gratis snak<span class="sr"> (åbner Calendly i en ny fane)</span></a></div>
+<footer><div class="wrap"><span>AI First. AI gjort enkelt.</span><span>Tlf. <a href="tel:+4571999727">71 99 97 27</a></span><span>En del af <a href="https://www.jpomarketing.dk/">JPO Marketing ApS</a> · Havnegade 39, 1058 København K · CVR 36400757</span></div></footer>
+<script>
+(function(){
+ var tabs=[].slice.call(document.querySelectorAll('[role=tab]')),box=document.getElementById('demo-box');
+ function panel(k){return document.getElementById('p'+k)}
+ function run(p){p.classList.remove('run');void p.offsetWidth;p.classList.add('run')}
+ function current(){return box.querySelector('.panel:not([hidden])')}
+ function show(i,focus){tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panel(k).hidden=!on;if(on){if(focus)t.focus();run(panel(k))}})}
+ function keys(e,i,n){var k=e.key;return k==='ArrowRight'||k==='ArrowDown'?(i+1)%n:k==='ArrowLeft'||k==='ArrowUp'?(i-1+n)%n:k==='Home'?0:k==='End'?n-1:-1}
+ tabs.forEach(function(t,i){t.tabIndex=i?-1:0;
+  t.addEventListener('click',function(){show(i)});
+  t.addEventListener('keydown',function(e){var j=keys(e,i,tabs.length);if(j>-1){e.preventDefault();show(j,true)}})});
+ document.getElementById('again').addEventListener('click',function(){run(current())});
+ if('IntersectionObserver' in window){var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){o.disconnect();run(current())}},{threshold:.35});o.observe(box)}
+ var opts=[].slice.call(document.querySelectorAll('[data-c]')),none=document.getElementById('c-none');
+ function pick(i,focus){none.hidden=true;opts.forEach(function(b,k){var on=k===i;b.setAttribute('aria-checked',on);b.tabIndex=on?0:-1;document.getElementById('c'+k).hidden=!on;if(on&&focus)b.focus()})}
+ opts.forEach(function(b,i){b.addEventListener('click',function(){pick(i)});
+  b.addEventListener('keydown',function(e){var j=keys(e,i,opts.length);if(j>-1){e.preventDefault();pick(j,true)}})});
+ var bar=document.getElementById('sticky'),hero=document.getElementById('top'),cta=document.getElementById('kontakt');
+ if('IntersectionObserver' in window){var past=false,atCta=false;
+  function upd(){bar.classList.toggle('on',past&&!atCta)}
+  new IntersectionObserver(function(e){past=!e[0].isIntersecting;upd()}).observe(hero);
+  new IntersectionObserver(function(e){atCta=e[0].isIntersecting;upd()}).observe(cta)}
+})();
+</script>
+</body>
+</html>
